@@ -1,0 +1,19 @@
+# Tema fijo del dashboard (claro, estilo tablero de instrumentos). Bahnschrift viene con Windows.
+[theme]
+base = "light"
+primaryColor = "#e8702a"
+backgroundColor = "#f4f5f7"
+secondaryBackgroundColor = "#eceef1"
+textColor = "#2b2d31"
+linkColor = "#2a78d6"
+font = "Bahnschrift, 'Segoe UI', Arial, sans-serif"
+headingFont = "Bahnschrift, 'Segoe UI', Arial, sans-serif"
+baseRadius = "small"
+borderColor = "#dfe2e7"
+showWidgetBorder = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

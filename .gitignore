@@ -1,0 +1,25 @@
+# Datos confidenciales del hackathon: nunca se versionan
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+reports/diccionario_datos.md
+
+# Modelos entrenados y salidas pesadas
+models/*
+!models/.gitkeep
+*.parquet
+*.pkl
+*.rds
+*.csv
+
+# Entorno y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
+Thumbs.db
