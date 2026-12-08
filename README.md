@@ -4,6 +4,22 @@ Estimación pitch-by-pitch de la calidad de cada lanzamiento en la LMB (Stuff+, 
 
 > Los datos son confidenciales y no se incluyen en el repositorio. Todo corre en local.
 
+![Portada del dashboard](reports/figures/manual_portada.png)
+
+## Resultados principales
+- **Validación fuera de muestra** con cuatro exámenes: pitchers no vistos, otra temporada, estadios de altitud extrema escondidos, y una prueba sin ningún estadio de altura. Los tres índices le ganan a la línea base (valor esperado por conteo) en los cuatro.
+- Sin haber visto ningún estadio de altura, Pitching+ logra en ellos casi lo mismo que viéndolos (R² 0.083 frente a 0.085): **el índice de densidad del aire basta para extrapolar a la altitud**.
+- **Stuff+ es estable:** se vuelve confiable con muy pocos lanzamientos, frente a unos 550 que necesita el resultado real.
+- **En la altura** (altitud extrema frente a nivel del mar):
+  - la bola se mueve cerca de 24 % menos, pero la velocidad y el giro no cambian;
+  - el flote de la recta vale la mitad (1.4 contra 2.8 puntos de Stuff+ por pulgada), mientras que la velocidad vale casi lo mismo;
+  - el cutter y el slider aguantan mejor (−0.7 y −3.0 puntos); el cambio es el que más pierde (−7.3);
+  - la bola bateada vuela 7.6 % más lejos y el jonrón por elevado sube de 12.4 % a 16.3 %.
+- **Dashboard para el coach** (Streamlit) con cinco pantallas: portada, simulador, plan en casa, conteo y mano, y caída del stuff.
+
+## Tecnologías
+Python · pandas · LightGBM · SHAP · scikit-learn · Streamlit · Plotly · matplotlib.
+
 ## Datos y uso
 - Los datos pitch-by-pitch de la LMB los proporcionaron **ISAC y Diablos Rojos** solo para el hackathon. Son de ellos, no de este equipo, y **no están aquí**: ni los datos, ni su diccionario, ni tablas de lanzamientos individuales.
 - Las reglas del reto permiten **presentar resultados pero no los datos**. Por eso este repo tiene el código, el dashboard y los entregables (documento técnico, manual, one-pager y figuras), que muestran solo resultados agregados, con los IDs anonimizados que venían en los datos.
